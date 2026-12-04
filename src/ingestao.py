@@ -52,6 +52,8 @@ CNV_FILES = [
     "MARCAUTI.CNV",
     "NACION3D.CNV",
     "RACACOR.CNV",
+    "IDENT.CNV",
+    "COMPLEX2.CNV"
 ]
 
 # urls para download
